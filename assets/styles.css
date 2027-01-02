@@ -65,7 +65,9 @@ h3{font-size:20px;font-weight:700;margin-bottom:10px}
 .hero .sub{font-size:19px;max-width:720px;color:#222;margin:0 0 28px}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .hero .ctas .textlink{font-weight:700;color:var(--ink);margin-left:6px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;padding:0;list-style:none}
+.hero .hero-note{margin:14px 0 0;font-size:16px;color:#333;max-width:760px}
+.hero .eyebrow{margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
 .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:600}
 /* callout */
 .callout{margin-top:28px;background:#fff;border-left:6px solid var(--orange);border-radius:10px;padding:22px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -155,7 +157,9 @@ td{text-align:center}
 @media (max-width:1023px){.g4{grid-template-columns:repeat(2,1fr)}.addons ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:767px){
  body{font-size:16px}.sec{padding:52px 0}.hero{padding:56px 0 52px}
- .hero h1{font-size:36px}h2{font-size:27px}.final h2{font-size:28px}
+ .hero h1{font-size:34px}h2{font-size:27px}.final h2{font-size:28px}
+ .hero-home .ctas .btn{flex:1 1 100%;text-align:center}
+ .hero-home .hero-note{font-size:15px}
  .g2,.g3,.g4{grid-template-columns:1fr}.addons ul{grid-template-columns:1fr}
  .site-footer .cols{grid-template-columns:1fr}.brand img{height:40px}
  .hero::after{display:none}
